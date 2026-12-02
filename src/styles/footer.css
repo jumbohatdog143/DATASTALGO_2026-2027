@@ -1,0 +1,83 @@
+
+.cbtl-footer {
+  background-color: #3b2923;
+  color: #ffffff;
+  padding: 65px 0 20px;
+  margin-top: 70px;
+}
+
+.footer-brand {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.footer-brand span {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+.footer-description {
+  color: #d8c9bd;
+  max-width: 350px;
+  line-height: 1.8;
+}
+
+.cbtl-footer h5 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-website-link {
+  color: #d8c9bd;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-website-link:hover {
+  color: #d6a36c;
+}
+
+.cbtl-footer p {
+  color: #d8c9bd;
+  line-height: 1.7;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 45px;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  margin: 0;
+}
+
+@media (max-width: 576px) {
+  .cbtl-footer {
+    padding: 45px 0 20px;
+  }
+
+  .footer-bottom {
+    margin-top: 30px;
+  }
+}
