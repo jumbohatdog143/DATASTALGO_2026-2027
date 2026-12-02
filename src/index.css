@@ -1,0 +1,76 @@
+
+/* Global website styles */
+
+:root {
+  font-family: 'Arial', sans-serif;
+  color: #34251f;
+  background-color: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+/* CBTL Navbar */
+
+.cbtl-navbar {
+  background-color: #ffffff;
+  padding: 20px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.cbtl-brand {
+  color: #4b3027;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cbtl-brand span {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 4px;
+  text-align: center;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar-links a {
+  color: #4b3027;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #a66b42;
+}
+
+@media (max-width: 576px) {
+  .cbtl-navbar .container {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .navbar-links {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
