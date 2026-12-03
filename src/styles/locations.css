@@ -1,0 +1,237 @@
+
+/* LOCATIONS PAGE */
+
+/* Locations Hero */
+.locations-hero {
+  padding: 90px 20px;
+  background:
+    linear-gradient(
+      rgba(40, 27, 21, 0.78),
+      rgba(40, 27, 21, 0.78)
+    ),
+    url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1800')
+    center/cover no-repeat;
+  color: #ffffff;
+  text-align: center;
+}
+
+.locations-hero .section-label {
+  color: #e6c89b;
+}
+
+.locations-hero h1 {
+  margin: 15px 0;
+  font-size: clamp(40px, 6vw, 58px);
+  font-weight: 700;
+}
+
+.locations-hero p:last-child {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #eee2d5;
+  line-height: 1.8;
+}
+
+/* Locations Introduction */
+.locations-intro {
+  padding-top: 75px;
+  padding-bottom: 75px;
+  text-align: center;
+}
+
+.locations-intro h2 {
+  margin: 15px 0;
+  color: #4b3027;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 700;
+}
+
+.locations-intro p:not(.section-label) {
+  max-width: 700px;
+  margin: 15px auto 25px;
+  color: #71645d;
+  line-height: 1.8;
+}
+
+/* Search and Store List */
+.locations-list-section {
+  padding: 75px 0;
+  background-color: #f8f5f0;
+}
+
+.locations-heading {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.locations-heading h2 {
+  color: #4b3027;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.locations-heading p {
+  color: #71645d;
+}
+
+.location-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  max-width: 850px;
+  margin: 0 auto 25px;
+}
+
+.location-search label,
+.location-city-filter label {
+  display: block;
+  margin-bottom: 8px;
+  color: #4b3027;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.location-controls .form-control,
+.location-controls .form-select {
+  min-height: 46px;
+  border-color: #d8cabe;
+}
+
+.location-controls .form-control:focus,
+.location-controls .form-select:focus {
+  border-color: #a7794d;
+  box-shadow: 0 0 0 0.2rem rgba(167, 121, 77, 0.15);
+}
+
+.location-results-count {
+  margin-bottom: 25px;
+  color: #71645d;
+  font-size: 14px;
+}
+
+/* Location Card */
+.location-card {
+  overflow: hidden;
+  border: 1px solid #eee8e1;
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(50, 35, 25, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(50, 35, 25, 0.12);
+}
+
+.location-card-image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.location-card-content {
+  padding: 24px;
+}
+
+.location-type {
+  color: #a7794d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.location-card-content h3 {
+  margin: 12px 0 8px;
+  color: #4b3027;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.location-area {
+  margin-bottom: 8px;
+  color: #a7794d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.location-address {
+  min-height: 65px;
+  color: #71645d;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.location-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #95683f;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.location-link:hover {
+  color: #4b3027;
+}
+
+/* Empty Search Results */
+.no-locations {
+  padding: 45px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.no-locations h3 {
+  color: #4b3027;
+  font-weight: 700;
+}
+
+.no-locations p {
+  margin: 12px 0 20px;
+  color: #71645d;
+}
+
+/* Information Notice */
+.location-notice {
+  padding: 75px 20px;
+  background-color: #eee5d9;
+  text-align: center;
+}
+
+.location-notice h2 {
+  color: #4b3027;
+  font-size: clamp(26px, 4vw, 36px);
+  font-weight: 700;
+}
+
+.location-notice p {
+  max-width: 650px;
+  margin: 18px auto;
+  color: #71645d;
+  line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .locations-hero {
+    padding: 70px 20px;
+  }
+
+  .locations-intro,
+  .locations-list-section,
+  .location-notice {
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  .location-controls {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .locations-heading h2 {
+    font-size: 27px;
+  }
+}
